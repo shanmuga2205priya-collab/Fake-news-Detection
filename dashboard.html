@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Dashboard</title>
+<link rel="stylesheet" href="css/style.css"/></head><body>
+  <div class="container">
+    <header class="header"><div class="brand">FakeNews<span style="color:#8b5cf6">Detector</span></div>
+      <nav class="navlinks"><a class="ghost" href="index.html">Home</a><button id="logout" class="btn">Logout</button></nav></header>
+    <main style="padding-top:20px">
+      <div class="dashboard-grid">
+        <div class="card">
+          <h3>Analyze text</h3>
+          <label>Paste article</label>
+          <textarea id="d-text"></textarea>
+          <div style="margin-top:10px"><button id="d-analyze" class="btn">Analyze</button></div>
+          <div id="d-result" class="result" style="display:none"></div>
+        </div>
+        <aside class="card">
+          <h4>Recent history</h4>
+          <div id="history" class="history muted">No history yet.</div>
+        </aside>
+      </div>
+    </main>
+    <footer class="site-footer">© 2025 FakeNewsDetector</footer>
+  </div>
+<script src="js/dashboard.js"></script></body></html>

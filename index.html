@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>FakeNewsDetector — Professional</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">FakeNews<span style="color:#8b5cf6">Detector</span></div>
+      <nav class="navlinks">
+        <a class="ghost" href="login.html">Login</a>
+        <a class="btn" href="register.html">Register</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-left">
+        <h1>Detect misinformation instantly</h1>
+        <p class="muted">Paste an article or headline and our model will score it for likely falsehoods. For best results, use longer excerpts (120+ words).</p>
+        <div style="margin-top:18px">
+          <a class="btn" href="dashboard.html">Open Dashboard</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <form id="quickForm" class="card-form">
+          <label for="text">Article text / Headline</label>
+          <textarea id="text" placeholder="Paste text here..."></textarea>
+          <div style="display:flex;gap:10px;margin-top:12px">
+            <button id="analyzeQuick" class="btn" type="button">Analyze</button>
+            <a href="login.html" class="ghost">Sign in to save results</a>
+          </div>
+          <div id="quickResult" class="result" style="display:none"></div>
+        </form>
+      </div>
+    </section>
+
+    <footer class="site-footer">© 2025 FakeNewsDetector — Demo project. Not for production use.</footer>
+  </div>
+
+<script src="js/quick.js"></script>
+</body>
+</html>
